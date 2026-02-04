@@ -10,6 +10,7 @@ output:
   bookdown::html_document2:
     echo: true
     number_sections: false
+    
     theme: spacelab
     toc: true
   bookdown::pdf_document2:
